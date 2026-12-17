@@ -28,5 +28,4 @@ androidLib {
 
 dependencies {
     implementation(projects.core.designsystem)
-    implementation(projects.core.kotlinextensions)
 }

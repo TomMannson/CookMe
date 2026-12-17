@@ -4,7 +4,6 @@ plugins {
     alias(libs.plugins.tom.application)
     kotlin("kapt")
     id("com.google.dagger.hilt.android")
-    id("de.mannodermaus.android-junit5")
     id("io.gitlab.arturbosch.detekt")
 }
 
@@ -16,12 +15,6 @@ androidApp {
         versionCode = 1
         versionName = "0.5"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-    }
-
-    testOptions {
-        unitTests.all {
-            it.useJUnitPlatform()
-        }
     }
 
     buildFeatures {
@@ -61,6 +54,8 @@ dependencies {
     implementation (libs.voyager.navigator)
     implementation (libs.voyager.screenmodel)
     implementation (libs.voyager.hiltintegration)
+
+    testImplementation(libs.test.junit)
 }
 
 kapt {

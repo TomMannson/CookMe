@@ -16,4 +16,6 @@ android {
 dependencies {
     api(libs.retrofit)
     api(libs.retrofitConverterScalars)
+
+    testImplementation(libs.test.junit)
 }
